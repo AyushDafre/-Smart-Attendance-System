@@ -1,0 +1,7 @@
+{
+  "name": "Remix: Smart Attendance System",
+  "description": "A web-based smart attendance system for managing students and tracking their attendance, converted from a C# console application.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
